@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দুর্নীতিবাজদের মুখোশ উন্মোচন</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1><i class="fas fa-mask"></i> মুখোশ উন্মোচন</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home"><i class="fas fa-home"></i> হোম</a></li>
+                <li><a href="#posts"><i class="fas fa-newspaper"></i> পোস্ট</a></li>
+                <li><a href="#expose"><i class="fas fa-fire"></i> এক্সপোজ</a></li>
+                <li><a href="#community"><i class="fas fa-users"></i> কমিউনিটি</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> তথ্য</a></li>
+                <li><button class="btn-login"><i class="fas fa-user-secret"></i> Anonymous Login</button></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="reveal-text">"যেখানে <span class="highlight">সত্য</span> চাপা পড়ে না,</h2>
+            <h2 class="reveal-text delay">মুখোশ <span class="highlight">খুলে</span> যায়।"</h2>
+            <p class="subtitle">সাধারণ মানুষের কণ্ঠস্বর, দুর্নীতিবাজদের চিহ্নিতকরণ</p>
+            <div class="hero-btns">
+                <button class="btn-primary" id="createPostBtn"><i class="fas fa-plus-circle"></i> নতুন পোস্ট</button>
+                <button class="btn-secondary"><i class="fas fa-play-circle"></i> ভিডিও দেখুন</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-card">
+            <h3>২,৫০০+</h3>
+            <p>এক্সপোজ পোস্ট</p>
+        </div>
+        <div class="stat-card">
+            <h3>১৫,০০০+</h3>
+            <p>কমিউনিটি মেম্বার</p>
+        </div>
+        <div class="stat-card">
+            <h3>৫০+</h3>
+            <p>চিহ্নিত দুর্নীতিবাজ</p>
+        </div>
+        <div class="stat-card">
+            <h3>১০০%</h3>
+            <p>অ্যানোনিমাস সুরক্ষা</p>
+        </div>
+    </section>
+
+    <!-- Posts Feed -->
+    <section class="feed-section" id="posts">
+        <div class="section-header">
+            <h2><i class="fas fa-bolt"></i> সাম্প্রতিক এক্সপোজ</h2>
+            <div class="filter-btns">
+                <button class="filter-btn active">সব পোস্ট</button>
+                <button class="filter-btn">ট্রেন্ডিং</button>
+                <button class="filter-btn">প্রমাণ সহ</button>
+            </div>
+        </div>
+
+        <div class="posts-container">
+            <!-- Post 1 -->
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="user-info">
+                        <div class="avatar anonymous">A</div>
+                        <div>
+                            <h4>অজ্ঞাতপরিচয়</h4>
+                            <span class="post-time">২ ঘন্টা আগে • <i class="fas fa-shield-alt"></i> Verified</span>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <button class="icon-btn"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                </div>
+                
+                <div class="post-content">
+                    <p>আজকে আমার এলাকার একটি সরকারি অফিসে দেখা গেল একজন কর্মকর্তা ঘুষ নিচ্ছেন একজন ঠিকাদারের কাছ থেকে। আমি ভিডিও রেকর্ড করে রেখেছি।</p>
+                    <div class="post-tags">
+                        <span class="tag">#ঘুষ</span>
+                        <span class="tag">#সরকারি_অফিস</span>
+                        <span class="tag">#ভিডিও_প্রমাণ</span>
+                    </div>
+                </div>
+
+                <div class="reactions-bar">
+                    <div class="reactions">
+                        <div class="reaction-btn" data-reaction="like">
+                            <span>👍</span>
+                            <span class="count">৪২</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="love">
+                            <span>❤️</span>
+                            <span class="count">১৮</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="haha">
+                            <span>😂</span>
+                            <span class="count">৭</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="shoe">
+                            <span>👞</span>
+                            <span class="count">১৫৬</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="spit">
+                            <span>💦</span>
+                            <span class="count">৮৯</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="angry">
+                            <span>😡</span>
+                            <span class="count">২০৩</span>
+                        </div>
+                    </div>
+                    <div class="post-stats">
+                        <span><i class="fas fa-comment"></i> ৪৫ মন্তব্য</span>
+                        <span><i class="fas fa-share"></i> ১২ শেয়ার</span>
+                    </div>
+                </div>
+
+                <div class="comment-section">
+                    <div class="comment-input">
+                        <div class="avatar user">T</div>
+                        <input type="text" placeholder="আপনার মন্তব্য লিখুন...">
+                        <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                    <div class="comments-container">
+                        <div class="comment">
+                            <div class="avatar">S</div>
+                            <div class="comment-content">
+                                <h5>সত্যসন্ধানী <span>• ৩০ মিনিট আগে</span></h5>
+                                <p>এই লোকটার সম্পর্কে আরো তথ্য আছে? আমি রিপোর্ট করবো!</p>
+                                <div class="comment-actions">
+                                    <button>লাইক</button>
+                                    <button>জবাব</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="user-info">
+                        <div class="avatar anonymous">N</div>
+                        <div>
+                            <h4>নির্বাক সাক্ষী</h4>
+                            <span class="post-time">১ দিন আগে • <i class="fas fa-star"></i> ট্রেন্ডিং</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="post-content">
+                    <p>পুলিশের একটি চেকপোস্টে নিয়মিত টাকা নিয়ে গাড়ি যেতে দেয়। প্রতিদিন লক্ষাধিক টাকা উসুল। কেউ কিছু বলে না!</p>
+                    <div class="post-tags">
+                        <span class="tag">#পুলিশ_দুর্নীতি</span>
+                        <span class="tag">#চেকপোস্ট</span>
+                    </div>
+                </div>
+
+                <div class="reactions-bar">
+                    <div class="reactions">
+                        <div class="reaction-btn" data-reaction="like">
+                            <span>👍</span>
+                            <span class="count">৩১০</span>
+                        </div>
+                        <div class="reaction-btn" data-reaction="shoe">
+                            <span>👞</span>
+                            <span class="count">৫০২</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Post Modal -->
+    <div class="modal-overlay" id="postModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3><i class="fas fa-exclamation-triangle"></i> নতুন এক্সপোজ তৈরি করুন</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label><i class="fas fa-user-secret"></i> আপনার পরিচয়</label>
+                    <select>
+                        <option>অজ্ঞাতপরিচয়</option>
+                        <option>নাম প্রকাশে অনিচ্ছুক</option>
+                        <option>সাংবাদিক</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-edit"></i> বিস্তারিত বর্ণনা</label>
+                    <textarea placeholder="ঘটনার বিস্তারিত বর্ণনা লিখুন..."></textarea>
+                    <div class="char-count">০/১০০০</div>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-tags"></i> ট্যাগস</label>
+                    <input type="text" placeholder="#ঘুষ #দুর্নীতি #প্রমাণ">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-paperclip"></i> প্রমাণ সংযুক্ত করুন</label>
+                    <div class="upload-options">
+                        <button class="upload-btn"><i class="fas fa-image"></i> ছবি</button>
+                        <button class="upload-btn"><i class="fas fa-video"></i> ভিডিও</button>
+                        <button class="upload-btn"><i class="fas fa-file-pdf"></i> ডকুমেন্ট</button>
+                    </div>
+                </div>
+                <div class="warning-box">
+                    <i class="fas fa-shield-alt"></i>
+                    <p>আপনার পরিচয় গোপন রাখা হবে। মিথ্যা তথ্য দেওয়া শাস্তিযোগ্য অপরাধ।</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancel">বাতিল</button>
+                <button class="btn-submit"><i class="fas fa-paper-plane"></i> প্রকাশ করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <button class="floating-btn" id="floatingExposeBtn">
+        <i class="fas fa-bullhorn"></i>
+        <span>এক্সপোজ করুন</span>
+    </button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-mask"></i> মুখোশ উন্মোচন</h3>
+                <p>সত্যের পক্ষে ন্যায়ের সংগ্রাম</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>গুরুত্বপূর্ণ লিংক</h4>
+                <ul>
+                    <li><a href="#">গোপনীয়তা নীতি</a></li>
+                    <li><a href="#">সুরক্ষা নির্দেশিকা</a></li>
+                    <li><a href="#">আইনি সতর্কতা</a></li>
+                    <li><a href="#">রিপোর্ট অপব্যবহার</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>যোগাযোগ</h4>
+                <p><i class="fas fa-envelope"></i> contact@maskunmochon.com</p>
+                <p><i class="fas fa-phone"></i> হেল্পলাইন: ০৯৬৩৮-XXXXXX</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>⚠️ সতর্কতা: এই প্ল্যাটফর্মে প্রকাশিত সকল তথ্য যাচাই করুন। আমরা কোনও ব্যক্তিকে হেয় প্রতিপন্ন করতে উৎসাহিত করি না।</p>
+            <p>© ২০২৩ মুখোশ উন্মোচন | সর্বস্বত্ব সংরক্ষিত</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
